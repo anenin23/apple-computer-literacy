@@ -14,6 +14,25 @@ brew install sublime-text
 > * 调整段落或者行的顺序，或者排序
 > * —— **还有无数因为你不知道所以才不需要的细节……**
 
+## 常用快捷键
+
+### 搜索与替换
+
+* **查找**：`⌘ Command + F`
+* **查找下一个**：`⌘ Command + G`
+* **查找上一个**：`⌘ Command + Shift + G`
+* **查找并替换**：`⌘ Command + Option + F`（或 `⌘ Command + H`）
+* **在多个文件中查找**：`⌘ Command + Shift + F`
+* **快速查找**（选中文字后查找相同内容）：`⌘ Command + E`
+* **增量查找**：`⌘ Command + I`
+
+### 批量替换技巧
+
+1. **替换单个**：在查找/替换对话框中，使用 `⌘ Command + Option + E` 替换当前匹配项
+2. **替换全部**：在查找/替换对话框中，使用 `⌘ Command + Option + Enter` 或点击 "Replace All" 按钮
+3. **多光标编辑**：`⌘ Command + D` 选择下一个相同的词，配合多光标同时编辑
+4. **列选择**：按住 `Option` 键拖动鼠标，或使用 `⌘ Command + Shift + L` 将多行选择转换为多光标
+
 以下是一个用 Sublime Text 多行同时操作的演示：
 
 ![](images/sublimetext-multiselection.gif)
